@@ -1,5 +1,5 @@
 (() => {
-  const endpoint = "";
+  const endpoint = "https://script.google.com/macros/s/AKfycbxf4EBUqGQuAb6gy54kNY-xTx4IDcQfiYwKiGSmIJ5DNAHuzwPRioRDyXBlhYmrFrU6/exec";
   if (!endpoint || navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
   const id = crypto.randomUUID();
   let first = true;
